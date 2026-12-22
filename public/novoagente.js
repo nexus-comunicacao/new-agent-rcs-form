@@ -26,6 +26,15 @@ const BRANDS = {
     accent: "#E8213A",
     supportEmail: "contato@msend.com.br",
   },
+  dizycommerce: {
+    slug: "dizycommerce",
+    name: "DizyCommerce",
+    // Logo sobre placa branca: a marca é azul-marinho e sumiria no fundo escuro.
+    logo: "./assets/logo-dizycommerce.png",
+    // Azul do logo em tom médio: o #233456 da marca não tem contraste no fundo navy.
+    accent: "#4A7DB3",
+    supportEmail: "suporte@dizycommerce.com.br",
+  },
 };
 
 // Mapeamento hostname → slug. Cada revenda aponta um subdomínio próprio
@@ -35,6 +44,7 @@ const BRANDS = {
 // funcionando como fallback pra preview/dev.
 const HOST_TO_SLUG = {
   "agente.agendecomia.com": "agendecomia",
+  "agente.dizycommerce.com.br": "dizycommerce",
 };
 
 const brand = (() => {
